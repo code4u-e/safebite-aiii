@@ -1,0 +1,13 @@
+measure,test_2025,check_2026
+Inspections,5919.0,4086.0
+Failure share,0.232,0.232
+ROC AUC,0.64,0.636
+Average precision,0.325,0.335
+Simple rule average precision,0.29,0.303
+Simulated visits,576.0,528.0
+Failures: original order,138.0,141.0
+Failures: simple rule,187.0,193.0
+Failures: ML ranking,218.0,204.0
+Failures: planner,221.0,195.0
+Travel km: ML ranking,6654.819,6129.263
+Travel km: planner,5250.557,4770.824
